@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+        <!--Author:Xavier Moore 232
+              Date:01/14/2026-->
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Xavier</title>
+        <link href="personal.css" rel="stylesheet">
+    </head>
+
+    <body>
+         <header class="site-header">        
+            <img src="Heading.jpg" alt="header">
+            <nav>
+                <!--<a id="navicon" href="#"><img src="navicon.svg" alt="navicon"></a>-->
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="family.html">Family</a></li>
+                    <li><a href="vacation.html">Vacations</a></li>
+                    <li><a href="aboutme.html">About Me</a></li>
+                </ul>
+                <h1>About Xavier</h1>
+        </nav>    
+        </header>
+
+        <main>
+            <img src="Screenshotlinkedin.png" alt="LinkedIn Page">
+            <h2>A Little More About Xavier</h2>
+            <p>
+                Xavier is a Sophomore in college currently and he is trying his best to learn anything and everything that he can to become a better software engineer in order to land a good role at a nice company.
+            </p>
+            <hr>
+            <h2>Contact Me</h2>
+            <form action="http://shearer.ksshosting.com/itss232/process.php" method="post">
+                    <p>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </p>
+                    <p>
+                        <label for="address1">Address 1</label>
+                        <input type="text" id="address1" name="adress1" required placeholder="">
+                    </p>
+                    <p>
+                        <label for="address2">Address2</label>
+                        <input type="text" id="address2" name="address2" placeholder="">
+                    </p>
+                    <p>
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" required >
+                    </p>
+                    <p>
+                        <label for="state">State</label>
+                        <select id="state" name="state">
+                            <option value="" disabled selected>Select a State</option>
+                            <option value="AL">AL</option>
+                            <option value="AK">AK</option>
+                            <option value="AR">AR</option>
+                            <option value="AZ">AZ</option>
+                            <option value="CA">CA</option>
+                            <option value="CO">CO</option>
+                            <option value="CT">CT</option>
+                            <option value="DC">DC</option>
+                            <option value="DE">DE</option>
+                            <option value="FL">FL</option>
+                            <option value="GA">GA</option>
+                            <option value="HI">HI</option>
+                            <option value="IA">IA</option>
+                            <option value="ID">ID</option>
+                            <option value="IL">IL</option>
+                            <option value="IN">IN</option>
+                            <option value="KS">KS</option>
+                            <option value="KY">KY</option>
+                            <option value="LA">LA</option>
+                            <option value="MA">MA</option>
+                            <option value="MD">MD</option>
+                            <option value="ME">ME</option>
+                            <option value="MI">MI</option>
+                            <option value="MN">MN</option>
+                            <option value="MO">MO</option>
+                            <option value="MS">MS</option>
+                            <option value="MT">MT</option>
+                            <option value="NC">NC</option>
+                            <option value="NE">NE</option>
+                            <option value="NH">NH</option>
+                            <option value="NJ">NJ</option>
+                            <option value="NM">NM</option>
+                            <option value="NV">NV</option>
+                            <option value="NY">NY</option>
+                            <option value="ND">ND</option>
+                            <option value="OH">OH</option>
+                            <option value="OK">OK</option>
+                            <option value="OR">OR</option>
+                            <option value="PA">PA</option>
+                            <option value="RI">RI</option>
+                            <option value="SC">SC</option>
+                            <option value="SD">SD</option>
+                            <option value="TN">TN</option>
+                            <option value="TX">TX</option>
+                            <option value="UT">UT</option>
+                            <option value="VT">VT</option>
+                            <option value="VA">VA</option>
+                            <option value="WA">WA</option>
+                            <option value="WI">WI</option>
+                            <option value="WV">WV</option>
+                            <option value="WY">WY</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="zip">Zip Code</label>
+                        <input type="text" id="zip" name="zip" required placeholder="nnnnn(-nnnn)" pattern="\d{5}(-\d{4})?">
+                    </p>
+                    <p>
+                        <label for="phone">Phone</label>
+                        <input type="text" id="phone" name="phone" required placeholder="(nnn) nnn-nnnn" pattern="^\(?\d{3}\)?[ -]?d{3}-\d{4}$">
+                    </p>
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="text" id="email" name="email" required placeholder="example@gmail.com">
+                    </p>
+                    <p>
+                        <label for="bdate">Birthdate</label>
+                        <input type="text" id="bdate" name="bdate" required placeholder="mm/dd/yyyy">
+                    </p>
+                    <p>
+                        <label for="referrer">Where did you hear about me?</label>
+                        <select id="referrer" name="referrer">
+                            <option value="google">Google</option>
+                            <option value="bing">Bing</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="wordofmouth">Word of Mouth</option>
+                        </select>
+                    </p>
+                    <div class="formRow">
+
+
+                            <fieldset class="radio">
+                            <label>Would you recommend this site to others?</label>
+                        <p>
+                            <input type="radio" name="recommend" id="recommendy" value="yes">
+                            <label for="recommendy" class="radio">yes</label>
+                        </p>
+                        <p>
+                            <input type="radio" name="recommend" id="recommendn" value="no">
+                            <label for="recommendn" class="radio">No</label>
+                        </p>
+                        </fieldset>
+                        <label for="comments">Questions/Comments</label>
+                        <textarea id="comments" name="comments"></textarea>
+                    </div>
+                        <button type="submit" value="submit" name="submit" id="submit">Submit</button>
+                        <button type="reset" value="reset" name="reset" id="reset">Reset</button>             
+            </form>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026, Xavier Moore, All Rights Reserved | <a href="mailto:xmoore50018@ucumberlands.edu">Contact the Author</a> | <br>
+             This was constructed as part of the course requirements for ITSS232 @ UC
+            </p>
+        </footer>
+        <script>script.js</script>
+    </body>
+</html>
